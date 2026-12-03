@@ -41,8 +41,9 @@ export class LookupsService {
     withColor.forEach(item => {
       const color = item['color'];
       if (typeof color === 'string') {
+        const itemCode = item.code.replaceAll(' ', '-');
         document.documentElement.style.setProperty(
-          `--${item.type.toLowerCase()}-${item.gameCode}-${item.code}`,
+          `--${item.type.toLowerCase()}-${item.gameCode}-${itemCode}`,
           color
         );
       }

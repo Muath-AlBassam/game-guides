@@ -59,14 +59,16 @@ export class Utils {
 
   static rarityCSSVar(gameCode: string, code: string | undefined) {
     if (gameCode && code) {
-      return `var(--rarity-${gameCode}-${code})`;
+      const resCode = code.replaceAll(' ', '-');
+      return `var(--rarity-${gameCode}-${resCode})`;
     }
     return '';
   }
 
   static elementCSSVar(gameCode: string, code: string | undefined, opacity?: number) {
     if (gameCode && code) {
-      const cssVar = `var(--element-${gameCode}-${code})`;
+      const resCode = code.replaceAll(' ', '-');
+      const cssVar = `var(--element-${gameCode}-${resCode})`;
       return opacity !== undefined ? `color-mix(in srgb, ${cssVar} ${opacity * 100}%, transparent)` : cssVar;
     }
     return '';

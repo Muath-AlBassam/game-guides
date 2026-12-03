@@ -5429,7 +5429,8 @@ let LookupsService = /*#__PURE__*/(() => {
       withColor.forEach(item => {
         const color = item['color'];
         if (typeof color === 'string') {
-          document.documentElement.style.setProperty(`--${item.type.toLowerCase()}-${item.gameCode}-${item.code}`, color);
+          const itemCode = item.code.replaceAll(' ', '-');
+          document.documentElement.style.setProperty(`--${item.type.toLowerCase()}-${item.gameCode}-${itemCode}`, color);
         }
       });
     }
@@ -7586,13 +7587,15 @@ class Utils {
   }
   static rarityCSSVar(gameCode, code) {
     if (gameCode && code) {
-      return `var(--rarity-${gameCode}-${code})`;
+      const resCode = code.replaceAll(' ', '-');
+      return `var(--rarity-${gameCode}-${resCode})`;
     }
     return '';
   }
   static elementCSSVar(gameCode, code, opacity) {
     if (gameCode && code) {
-      const cssVar = `var(--element-${gameCode}-${code})`;
+      const resCode = code.replaceAll(' ', '-');
+      const cssVar = `var(--element-${gameCode}-${resCode})`;
       return opacity !== undefined ? `color-mix(in srgb, ${cssVar} ${opacity * 100}%, transparent)` : cssVar;
     }
     return '';
