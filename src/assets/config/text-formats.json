@@ -268,6 +268,18 @@
         "direction": "left"
       }
     },
+    {
+      "groupId": 2,
+      "title": "Arrow (Two Way)",
+      "games": ["ALL"],
+      "offset": 12,
+      "regex": "(?<![A-Za-z0-9])arrow_twoway(?![A-Za-z0-9])",
+      "flags": "g",
+      "replacement": {
+        "type": "arrow",
+        "direction": "twoway"
+      }
+    },
 
     {
       "groupId": 4,

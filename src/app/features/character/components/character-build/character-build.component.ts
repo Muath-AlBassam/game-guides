@@ -2,7 +2,7 @@ import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { GameUtils } from '@shared/utils/game-utils';
 import { BuildsService } from '@shared/api/builds.service';
 import { Utils } from '@shared/utils/utils';
-import { BuildModel } from '@shared/models/build.model';
+import { BuildLoadoutModel } from '@shared/models/build.model';
 
 @Component({
   selector: 'app-character-build',
@@ -13,11 +13,13 @@ export class CharacterBuildComponent implements OnInit {
 
   @Input() character!: string;
   @Input() simpleView: boolean = false;
+  @Input() loadoutStyle: 'tab' | 'number' = 'tab';
   @Output() hasBuild: EventEmitter<boolean> = new EventEmitter<boolean>();
 
-  buildmd: BuildModel | undefined = undefined;
+  buildmd: BuildLoadoutModel | undefined = undefined;
   weaponsLabel: string = '';
   setsLabel: string = '';
+  currentLoadoutIndex: number = 0;
 
   constructor(private buildsService: BuildsService) { }
 

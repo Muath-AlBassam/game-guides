@@ -428,6 +428,51 @@ app-nav.active~.main-content {
   inset: 1px;
 }
 
+/* Angular Material - Tab -------------------------------------------------- */
+.gagu-tab .mat-mdc-tab-body-content {
+  overflow: hidden !important;
+}
+/* Tab height */
+.gagu-tab {
+  --mat-tab-header-container-height: 40px;
+}
+.gagu-tab .mat-mdc-tab {
+  height: 40px !important;
+  margin-bottom: 10px !important;
+}
+/* Inactive tab text */
+.gagu-tab .mat-mdc-tab .mdc-tab__text-label {
+  color: grey !important;
+}
+.gagu-tab .mat-mdc-tab .mdc-tab__text-label::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background-color: grey;
+  margin-right: 6px;
+  position: relative;
+}
+/* Active tab text */
+.gagu-tab .mat-mdc-tab.mdc-tab--active .mdc-tab__text-label {
+  color: white !important;
+}
+.gagu-tab .mat-mdc-tab.mdc-tab--active .mdc-tab__text-label::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background-color: var(--border-color);;
+  margin-right: 6px;
+  position: relative;
+}
+/* Active tab indicator */
+.gagu-tab .mdc-tab-indicator__content--underline {
+  border-color: var(--border-color) !important;
+}
+
 /* NG select --------------------------------------------------------------- */
 .ng-select.gagu-multi-form-control .ng-select-container {
   width: 100%;

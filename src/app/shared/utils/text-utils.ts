@@ -260,12 +260,13 @@ export class TextUtils {
     return `<span class="html-tooltip">${text}<span class="tooltip-content">${tooltip}</span></span>`;
   }
 
-  private arrow(direction: 'up' | 'down' | 'left' | 'right'): string {
+  private arrow(direction: 'up' | 'down' | 'left' | 'right' | 'twoway'): string {
     const arrows = {
       up: Constants.unicode.arrow_up,
       down: Constants.unicode.arrow_down,
       left: Constants.unicode.arrow_left,
-      right: Constants.unicode.arrow_right
+      right: Constants.unicode.arrow_right,
+      twoway: Constants.unicode.twoWayArrow
     };
     return `<span style="margin: auto 5px;">${arrows[direction]}</span>`;
   }

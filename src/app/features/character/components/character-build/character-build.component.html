@@ -1,72 +1,88 @@
 @if (buildmd) {
-  @if (simpleView) {
-    <!-- SIMPLE VIEW -->
-    <div class="simple-build">
-      <div class="build-block">
-        <span class="label">{{ weaponsLabel }}</span>
-        <div>
-          @for (weapon of buildmd.weapons; track weapon.name) {
-            <app-weapon-details
-              [weaponName]="weapon.name"
-              [showAdditionalInfo]="false"
-              [dimensions]="50"
-              [backgroundStyle]="'fade'">
-            </app-weapon-details>
-          }
-        </div>
-      </div>
-      <div class="build-block">
-        <span class="label">{{ setsLabel }}</span>
-        <div>
-          @for (set of buildmd.sets; track set.name) {
-            <app-set-details
-              [setName]="set.name"
-              [equippedPieces]="set.equippedPieces"
-              [dimensions]="50"
-              [backgroundStyle]="'fade'">
-            </app-set-details>
-          }
-        </div>
-      </div>
-    </div>
-  } @else {
-    <!-- DEFAULT VIEW -->
-    <div>
-      <div style="width: 100%; height: 100%;">
-        <h5
-          class="content-header"
-          style="margin-top: 0;">
-          {{ weaponsLabel }}
-        </h5>
-        <div class="row">
-          @for (weapon of buildmd.weapons; track weapon.name) {
-            <div [ngClass]="{
-              'col-md-6': !isMobile() && this.buildmd.weapons.length > 1,
-              'col-md-12': isMobile() || this.buildmd.weapons.length == 1,
-            }">
-              <app-weapon-details
-                [weaponName]="weapon.name"
-                [showAdditionalInfo]="false">
-              </app-weapon-details>
-            </div>
-          }
-        </div>
-
-        <h5 class="content-header">
-          {{ setsLabel }}
-        </h5>
-        <div class="row">
-          @for (set of buildmd.sets; track set.name) {
-            <div [ngClass]="{
-              'col-md-6': !isMobile() && this.buildmd.sets.length > 2,
-              'col-md-12': isMobile() || this.buildmd.sets.length <= 2,
-            }">
-              <app-set-details [setName]="set.name" [equippedPieces]="set.equippedPieces">
-              </app-set-details>
-            </div>
-          }
-        </div>
-      </div>
+  @if (loadoutStyle == 'tab') {
+    <mat-tab-group class="gagu-tab">
+      @for (loadout of buildmd.loadouts; track $index) {
+        <mat-tab [label]="'Loadout ' + loadout.id">
+          <div [ngClass]="{'simple-build': simpleView}">
+            <ng-container
+              [ngTemplateOutlet]="loadoutTemplate"
+              [ngTemplateOutletContext]="{ loadout: loadout }">
+            </ng-container>
+          </div>
+        </mat-tab>
+      }
+    </mat-tab-group>
+  } @else if (loadoutStyle == 'number') {
+    @if (buildmd.loadouts.length > 1) {
+      <span style="color: grey;">Loadouts: </span>
+      @for (loadout of buildmd.loadouts; track $index) {
+        <span
+          class="loadout-number"
+          [ngClass]="{'active': currentLoadoutIndex == $index}"
+          (click)="currentLoadoutIndex = $index">
+          {{ $index + 1 }}
+        </span>
+      }
+    }
+    <div [ngClass]="{'simple-build': simpleView}">
+      <ng-container
+        [ngTemplateOutlet]="loadoutTemplate"
+        [ngTemplateOutletContext]="{ loadout: buildmd.loadouts[currentLoadoutIndex]}">
+      </ng-container>
     </div>
   }
 }
+
+<ng-template #loadoutTemplate let-loadout="loadout">
+  <div class="weapon-block">
+    @if (simpleView) {
+      <span class="label">{{ weaponsLabel }}</span>
+    } @else {
+      <h5
+        class="content-header"
+        style="margin-top: 10px;">
+        {{ weaponsLabel }}
+      </h5>
+    }
+    <div class="row">
+      @for (weapon of loadout?.weapons; track weapon.name) {
+        <div [ngClass]="{
+          'col-md-6': !isMobile() && loadout.weapons.length > 1,
+          'col-md-12': isMobile() || loadout.weapons.length == 1,
+        }">
+          <app-weapon-details
+            [weaponName]="weapon.name"
+            [showAdditionalInfo]="false"
+            [dimensions]="simpleView ? 50 : 80"
+            [backgroundStyle]="simpleView ? 'fade' : 'solid'">
+          </app-weapon-details>
+        </div>
+      }
+    </div>
+  </div>
+
+  <div class="set-block">
+    @if (simpleView) {
+      <span class="label">{{ setsLabel }}</span>
+    } @else {
+      <h5 class="content-header">
+        {{ setsLabel }}
+      </h5>
+    }
+    <div class="row">
+      @for (set of loadout?.sets; track set.name) {
+        <div [ngClass]="{
+          'col-md-6': !isMobile() && loadout.sets.length > 2,
+          'col-md-12': isMobile() || loadout.sets.length <= 2,
+        }">
+          <app-set-details
+            [setName]="set.name"
+            [equippedPieces]="set.equippedPieces"
+            [dimensions]="simpleView ? 50 : 80"
+            [backgroundStyle]="simpleView ? 'fade' : 'solid'">
+          </app-set-details>
+        </div>
+      }
+    </div>
+  </div>
+</ng-template>

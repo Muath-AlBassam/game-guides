@@ -46,6 +46,7 @@ import { NgSelectModule } from '@ng-select/ng-select';
 import { ListByCategoryComponent } from '@shared/components/list-by-category/list-by-category.component';
 import { TeamTagsComponent } from './features/team/components/team-tags/team-tags.component';
 import { ImageDialogComponent } from './shared/components/image-dialog/image-dialog.component';
+import { MatTabsModule } from '@angular/material/tabs';
 
 
 @NgModule({
@@ -98,7 +99,8 @@ import { ImageDialogComponent } from './shared/components/image-dialog/image-dia
     HttpClientModule,
     MatDialogModule,
     NgbModule,
-    NgSelectModule
+    NgSelectModule,
+    MatTabsModule
   ],
   providers: [],
   bootstrap: [AppComponent]

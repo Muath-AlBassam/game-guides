@@ -2,15 +2,16 @@ import { Injectable } from '@angular/core';
 import { DataClientService } from '@shared/api/data-client.service';
 import { Utils } from '@shared/utils/utils';
 import { StoreKeys, StoreService } from '@shared/services/store.service';
-import { BuildFlatModel, BuildModel } from '@shared/models/build.model';
+import { BuildFlatModel, BuildLoadoutModel } from '@shared/models/build.model';
 
 @Injectable({
   providedIn: 'root'
 })
 export class BuildsService {
 
-  buildsList: BuildModel[] = [];
   flatList: BuildFlatModel[] = [];
+  buildsLoadoutsList: BuildLoadoutModel[] = [];
+
 
   constructor(
     private dataClient: DataClientService,
@@ -28,29 +29,42 @@ export class BuildsService {
         character: b.CHARACTER_CODE,
         type: b.TYPE,
         name: b.NAME,
+        loadout: b.LOADOUT,
         ...(b.EXTRA_FIELDS ? JSON.parse(b.EXTRA_FIELDS) : {})
       }));
-
-      const grouped = Utils.groupBy(this.flatList, 'gameCode', 'character');
-      // loop through object variables and read list items
-      grouped.forEach((val, key) => {
-        this.buildsList.push({
-          gameCode: val[0].gameCode,
-          character: val[0].character,
-          weapons: val
-            .filter((w: any) => w.type === 'WEAPON')
-            ?.map((w: any) => ({ name: w.name })),
-          sets: val
-            .filter((s: any) => s.type === 'SET')
-            ?.map((s: any) => ({ name: s.name, equippedPieces: String(s['equippedPieces']) }))
-        });
-      });
+      this.convertToLoadoutList();
     });
   }
 
-  getByCharacter(characterName: string): BuildModel | undefined {
+  private convertToLoadoutList(): void {
+    const grouped = Utils.groupBy(this.flatList, 'gameCode', 'character');
+    grouped.forEach((val: BuildFlatModel[], key) => {
+      const loadoutIds = [...new Set(val.map((v: BuildFlatModel) => v.loadout))];
+      this.buildsLoadoutsList.push({
+        gameCode: val[0].gameCode,
+        character: val[0].character,
+        loadouts: loadoutIds.map(id => {
+          return {
+            id: id,
+            weapons: val
+              .filter((w: any) => w.type === 'WEAPON' && w.loadout == id)
+              ?.map((w: any) => ({
+                name: w.name
+              })),
+            sets: val
+              .filter((s: any) => s.type === 'SET' && s.loadout == id)
+              ?.map((s: any) => ({
+                name: s.name,
+                equippedPieces: String(s['equippedPieces'])
+              }))
+          }
+        })
+      });
+    });
+  }
+  getByCharacter(characterName: string): BuildLoadoutModel | undefined {
     const gameCode = this.store.get(StoreKeys.GAME_CODE);
-    return this.buildsList
+    return this.buildsLoadoutsList
       .find(b => b.gameCode == gameCode && b.character == characterName);
   }
 
