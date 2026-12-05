@@ -74,13 +74,4 @@ export class BuildsService {
       .filter(b => b.gameCode == gameCode && b.type == type && b.name == name)
       .map(b => b.character);
   }
-
-  /*
-  countBySet(set: any) {
-    const gameCode = this.store.get(StoreKeys.GAME_CODE);
-    return this.flatList
-      .filter(b => b.gameCode == gameCode && b.type == 'SET' && b.name == set)
-      .length;
-  }
-  */
 }

@@ -2732,6 +2732,11 @@ app-nav.active~.main-content {
 .gagu-tab .mdc-tab-indicator__content--underline {
   border-color: var(--border-color) !important;
 }
+.gagu-tab.hide-tab-header {
+  .mat-mdc-tab-header {
+    display: none;
+  }
+}
 
 /* NG select --------------------------------------------------------------- */
 .ng-select.gagu-multi-form-control .ng-select-container {

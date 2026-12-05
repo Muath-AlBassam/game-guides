@@ -25,15 +25,19 @@ export class CharacterBuildComponent implements OnInit {
 
   ngOnInit(): void {
     this.loadBuild();
-    if (this.buildmd) {
-      this.weaponsLabel = GameUtils.getWeaponsLabel(this.buildmd.gameCode);
-      this.setsLabel = GameUtils.getSetsLabel(this.buildmd.gameCode);
-    }
+    this.renderLabels();
   }
 
   loadBuild(): void {
     this.buildmd = this.buildsService.getByCharacter(this.character);
     this.hasBuild.emit(this.buildmd != null);
+  }
+
+  renderLabels(): void {
+    if (this.buildmd) {
+      this.weaponsLabel = GameUtils.getWeaponsLabel(this.buildmd.gameCode);
+      this.setsLabel = GameUtils.getSetsLabel(this.buildmd.gameCode);
+    }
   }
 
   isMobile(): boolean {

@@ -911,13 +911,13 @@ __webpack_require__.r(__webpack_exports__);
 
 const _forTrack0 = ($index, $item) => $item.name;
 const _c0 = a0 => ({
-  "simple-build": a0
-});
-const _c1 = a0 => ({
   loadout: a0
 });
-const _c2 = a0 => ({
+const _c1 = a0 => ({
   "active": a0
+});
+const _c2 = a0 => ({
+  "simple-build": a0
 });
 const _c3 = (a0, a1) => ({
   "col-md-6": a0,
@@ -925,192 +925,188 @@ const _c3 = (a0, a1) => ({
 });
 function CharacterBuildComponent_Conditional_0_Conditional_0_For_2_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "mat-tab", 2)(1, "div", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementContainer"](2, 4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "mat-tab", 3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementContainer"](1, 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const loadout_r1 = ctx.$implicit;
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](3);
-    const loadoutTemplate_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵreference"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("label", "Loadout " + loadout_r1.id);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](3);
+    const loadoutTemplate_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵreference"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("label", loadout_r1.id);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](4, _c0, ctx_r1.simpleView));
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngTemplateOutlet", loadoutTemplate_r3)("ngTemplateOutletContext", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](6, _c1, loadout_r1));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngTemplateOutlet", loadoutTemplate_r2)("ngTemplateOutletContext", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](3, _c0, loadout_r1));
   }
 }
 function CharacterBuildComponent_Conditional_0_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "mat-tab-group", 1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](1, CharacterBuildComponent_Conditional_0_Conditional_0_For_2_Template, 3, 8, "mat-tab", 2, _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterTrackByIndex"]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "mat-tab-group", 2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](1, CharacterBuildComponent_Conditional_0_Conditional_0_For_2_Template, 2, 5, "mat-tab", 3, _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterTrackByIndex"]);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵclassProp"]("hide-tab-header", ctx_r2.buildmd.loadouts.length == 1);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeater"](ctx_r1.buildmd.loadouts);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeater"](ctx_r2.buildmd.loadouts);
   }
 }
-function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_For_3_Template(rf, ctx) {
+function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_For_1_Template(rf, ctx) {
   if (rf & 1) {
     const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "span", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵlistener"]("click", function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_For_3_Template_span_click_0_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵlistener"]("click", function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_For_1_Template_span_click_0_listener() {
       const $index_r5 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrestoreView"](_r4).$index;
-      const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](4);
-      return _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵresetView"](ctx_r1.currentLoadoutIndex = $index_r5);
+      const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](4);
+      return _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵresetView"](ctx_r2.currentLoadoutIndex = $index_r5);
     });
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const $index_r5 = ctx.$index;
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](2, _c2, ctx_r1.currentLoadoutIndex == $index_r5));
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](2, _c1, ctx_r2.currentLoadoutIndex == $index_r5));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate1"](" ", $index_r5 + 1, " ");
   }
 }
-function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_Template(rf, ctx) {
+function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "span", 5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1, "Loadouts: ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](2, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_For_3_Template, 2, 4, "span", 6, _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterTrackByIndex"]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](0, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_For_1_Template, 2, 4, "span", 6, _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterTrackByIndex"]);
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeater"](ctx_r1.buildmd.loadouts);
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeater"](ctx_r2.buildmd.loadouts);
   }
 }
 function CharacterBuildComponent_Conditional_0_Conditional_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_Template, 4, 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](1, "div", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementContainer"](2, 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "span", 5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1, "Loadouts: ");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](2, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_Template, 2, 0);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementContainer"](3, 4);
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
-    const loadoutTemplate_r3 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵreference"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](0, ctx_r1.buildmd.loadouts.length > 1 ? 0 : -1);
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    const loadoutTemplate_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵreference"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](2, ctx_r2.buildmd.loadouts.length > 1 ? 2 : -1);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](4, _c0, ctx_r1.simpleView));
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngTemplateOutlet", loadoutTemplate_r3)("ngTemplateOutletContext", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](6, _c1, ctx_r1.buildmd.loadouts[ctx_r1.currentLoadoutIndex]));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngTemplateOutlet", loadoutTemplate_r2)("ngTemplateOutletContext", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](3, _c0, ctx_r2.buildmd.loadouts[ctx_r2.currentLoadoutIndex]));
   }
 }
 function CharacterBuildComponent_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Conditional_0_Template, 3, 0, "mat-tab-group", 1)(1, CharacterBuildComponent_Conditional_0_Conditional_1_Template, 3, 8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Conditional_0_Template, 3, 2, "mat-tab-group", 1)(1, CharacterBuildComponent_Conditional_0_Conditional_1_Template, 4, 5);
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](0, ctx_r1.loadoutStyle == "tab" ? 0 : ctx_r1.loadoutStyle == "number" ? 1 : -1);
-  }
-}
-function CharacterBuildComponent_ng_template_1_Conditional_1_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "span", 9);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](ctx_r1.weaponsLabel);
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](0, ctx_r2.loadoutStyle == "tab" ? 0 : ctx_r2.loadoutStyle == "number" ? 1 : -1);
   }
 }
 function CharacterBuildComponent_ng_template_1_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "h5", 12);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "span", 10);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate1"](" ", ctx_r1.weaponsLabel, " ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](ctx_r2.weaponsLabel);
   }
 }
-function CharacterBuildComponent_ng_template_1_For_5_Template(rf, ctx) {
+function CharacterBuildComponent_ng_template_1_Conditional_3_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "div", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelement"](1, "app-weapon-details", 13);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "h5", 13);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate1"](" ", ctx_r2.weaponsLabel, " ");
+  }
+}
+function CharacterBuildComponent_ng_template_1_For_6_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "div", 8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelement"](1, "app-weapon-details", 14);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const weapon_r6 = ctx.$implicit;
     const loadout_r7 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]().loadout;
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](5, _c3, !ctx_r1.isMobile() && loadout_r7.weapons.length > 1, ctx_r1.isMobile() || loadout_r7.weapons.length == 1));
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](5, _c3, !ctx_r2.isMobile() && loadout_r7.weapons.length > 1, ctx_r2.isMobile() || loadout_r7.weapons.length == 1));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("weaponName", weapon_r6.name)("showAdditionalInfo", false)("dimensions", ctx_r1.simpleView ? 50 : 80)("backgroundStyle", ctx_r1.simpleView ? "fade" : "solid");
-  }
-}
-function CharacterBuildComponent_ng_template_1_Conditional_7_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "span", 9);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
-  }
-  if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](ctx_r1.setsLabel);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("weaponName", weapon_r6.name)("showAdditionalInfo", false)("dimensions", ctx_r2.simpleView ? 50 : 80)("backgroundStyle", ctx_r2.simpleView ? "fade" : "solid");
   }
 }
 function CharacterBuildComponent_ng_template_1_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "h5", 14);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "span", 10);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate1"](" ", ctx_r1.setsLabel, " ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate"](ctx_r2.setsLabel);
   }
 }
-function CharacterBuildComponent_ng_template_1_For_11_Template(rf, ctx) {
+function CharacterBuildComponent_ng_template_1_Conditional_9_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "div", 3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelement"](1, "app-set-details", 15);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "h5", 15);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate1"](" ", ctx_r2.setsLabel, " ");
+  }
+}
+function CharacterBuildComponent_ng_template_1_For_12_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "div", 8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelement"](1, "app-set-details", 16);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const set_r8 = ctx.$implicit;
     const loadout_r7 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]().loadout;
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](5, _c3, !ctx_r1.isMobile() && loadout_r7.sets.length > 2, ctx_r1.isMobile() || loadout_r7.sets.length <= 2));
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction2"](5, _c3, !ctx_r2.isMobile() && loadout_r7.sets.length > 2, ctx_r2.isMobile() || loadout_r7.sets.length <= 2));
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("setName", set_r8.name)("equippedPieces", set_r8.equippedPieces)("dimensions", ctx_r1.simpleView ? 50 : 80)("backgroundStyle", ctx_r1.simpleView ? "fade" : "solid");
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("setName", set_r8.name)("equippedPieces", set_r8.equippedPieces)("dimensions", ctx_r2.simpleView ? 50 : 80)("backgroundStyle", ctx_r2.simpleView ? "fade" : "solid");
   }
 }
 function CharacterBuildComponent_ng_template_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "div", 8);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](1, CharacterBuildComponent_ng_template_1_Conditional_1_Template, 2, 1, "span", 9)(2, CharacterBuildComponent_ng_template_1_Conditional_2_Template, 2, 1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](3, "div", 10);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](4, CharacterBuildComponent_ng_template_1_For_5_Template, 2, 8, "div", 3, _forTrack0);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](0, "div", 8)(1, "div", 9);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](2, CharacterBuildComponent_ng_template_1_Conditional_2_Template, 2, 1, "span", 10)(3, CharacterBuildComponent_ng_template_1_Conditional_3_Template, 2, 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](4, "div", 11);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](5, CharacterBuildComponent_ng_template_1_For_6_Template, 2, 8, "div", 8, _forTrack0);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]()();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](6, "div", 11);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](7, CharacterBuildComponent_ng_template_1_Conditional_7_Template, 2, 1, "span", 9)(8, CharacterBuildComponent_ng_template_1_Conditional_8_Template, 2, 1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](9, "div", 10);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](10, CharacterBuildComponent_ng_template_1_For_11_Template, 2, 8, "div", 3, _forTrack0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]()();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](7, "div", 12);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](8, CharacterBuildComponent_ng_template_1_Conditional_8_Template, 2, 1, "span", 10)(9, CharacterBuildComponent_ng_template_1_Conditional_9_Template, 2, 1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementStart"](10, "div", 11);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeaterCreate"](11, CharacterBuildComponent_ng_template_1_For_12_Template, 2, 8, "div", 8, _forTrack0);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵelementEnd"]()()();
   }
   if (rf & 2) {
     const loadout_r7 = ctx.loadout;
-    const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](1, ctx_r1.simpleView ? 1 : 2);
+    const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵnextContext"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵpureFunction1"](3, _c2, ctx_r2.simpleView));
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](2, ctx_r2.simpleView ? 2 : 3);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeater"](loadout_r7 == null ? null : loadout_r7.weapons);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](3);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](7, ctx_r1.simpleView ? 7 : 8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](8, ctx_r2.simpleView ? 8 : 9);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](3);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵrepeater"](loadout_r7 == null ? null : loadout_r7.sets);
   }
@@ -1129,14 +1125,17 @@ let CharacterBuildComponent = /*#__PURE__*/(() => {
     }
     ngOnInit() {
       this.loadBuild();
-      if (this.buildmd) {
-        this.weaponsLabel = _shared_utils_game_utils__WEBPACK_IMPORTED_MODULE_0__.GameUtils.getWeaponsLabel(this.buildmd.gameCode);
-        this.setsLabel = _shared_utils_game_utils__WEBPACK_IMPORTED_MODULE_0__.GameUtils.getSetsLabel(this.buildmd.gameCode);
-      }
+      this.renderLabels();
     }
     loadBuild() {
       this.buildmd = this.buildsService.getByCharacter(this.character);
       this.hasBuild.emit(this.buildmd != null);
+    }
+    renderLabels() {
+      if (this.buildmd) {
+        this.weaponsLabel = _shared_utils_game_utils__WEBPACK_IMPORTED_MODULE_0__.GameUtils.getWeaponsLabel(this.buildmd.gameCode);
+        this.setsLabel = _shared_utils_game_utils__WEBPACK_IMPORTED_MODULE_0__.GameUtils.getSetsLabel(this.buildmd.gameCode);
+      }
     }
     isMobile() {
       return _shared_utils_utils__WEBPACK_IMPORTED_MODULE_1__.Utils.isMobile();
@@ -1160,10 +1159,10 @@ let CharacterBuildComponent = /*#__PURE__*/(() => {
         },
         decls: 3,
         vars: 1,
-        consts: [["loadoutTemplate", ""], [1, "gagu-tab"], [3, "label"], [3, "ngClass"], [3, "ngTemplateOutlet", "ngTemplateOutletContext"], [2, "color", "grey"], [1, "loadout-number", 3, "ngClass"], [1, "loadout-number", 3, "click", "ngClass"], [1, "weapon-block"], [1, "label"], [1, "row"], [1, "set-block"], [1, "content-header", 2, "margin-top", "10px"], [3, "weaponName", "showAdditionalInfo", "dimensions", "backgroundStyle"], [1, "content-header"], [3, "setName", "equippedPieces", "dimensions", "backgroundStyle"]],
+        consts: [["loadoutTemplate", ""], [1, "gagu-tab", 3, "hide-tab-header"], [1, "gagu-tab"], [3, "label"], [3, "ngTemplateOutlet", "ngTemplateOutletContext"], [2, "color", "grey"], [1, "loadout-number", 3, "ngClass"], [1, "loadout-number", 3, "click", "ngClass"], [3, "ngClass"], [1, "weapon-block"], [1, "label"], [1, "row"], [1, "set-block"], [1, "content-header", 2, "margin-top", "10px"], [3, "weaponName", "showAdditionalInfo", "dimensions", "backgroundStyle"], [1, "content-header"], [3, "setName", "equippedPieces", "dimensions", "backgroundStyle"]],
         template: function CharacterBuildComponent_Template(rf, ctx) {
           if (rf & 1) {
-            _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Template, 2, 1)(1, CharacterBuildComponent_ng_template_1_Template, 12, 2, "ng-template", null, 0, _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplateRefExtractor"]);
+            _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Template, 2, 1)(1, CharacterBuildComponent_ng_template_1_Template, 13, 5, "ng-template", null, 0, _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtemplateRefExtractor"]);
           }
           if (rf & 2) {
             _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵconditional"](0, ctx.buildmd ? 0 : -1);

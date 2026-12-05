@@ -2,7 +2,7 @@ export interface BuildLoadoutModel {
   gameCode: string;
   character: string;
   loadouts: {
-    id: number,
+    id: string,
     weapons: { name: string; }[];
     sets: { name: string; equippedPieces: string; }[];
   }[]
@@ -13,7 +13,7 @@ export interface BuildFlatModel {
   character: string;
   type: string;
   name: string;
-  loadout: number;
+  loadout: string;
 
   // EXTRA_FIELDS
   [key: string]: unknown;
