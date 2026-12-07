@@ -1,49 +1,73 @@
-@if (set) {
+@if (equipment) {
   <div
-    class="set-container"
+    class="equipment-container"
     [ngClass]="{
       'expandable': showExpandArrow,
-      'set-container__none': backgroundStyle === 'none' || (backgroundStyle == 'fade' && !rarity),
-      'set-container__solid': backgroundStyle === 'solid',
+      'equipment-container__none': backgroundStyle === 'none' || (backgroundStyle == 'fade' && !rarity),
+      'equipment-container__solid': backgroundStyle === 'solid',
       'rarity-background-fade': isBackgroundStyleFade
     }"
     [style.--rarity-color]="rarity ? Utils.rarityCSSVar(rarity.gameCode, rarity.code) : 'transparent'"
-    [style.--set-dimension.px]="dimensions"
-    [ngbPopover]="setEffectPopover"
-    [popoverTitle]="set.name"
+    [style.--equipment-dimension.px]="dimensions"
+    [ngbPopover]="equipmentEffectPopover"
+    [popoverTitle]="equipment.name"
     popoverClass="gagu-popover"
     [disablePopover]="!hasPopoverEffect"
     container="body">
 
     <!-- Image -->
     <div
-      class="set-image"
-      [style]="rarity && backgroundStyle == 'solid' ? rarity['backgroundStyle'] : ''">
-
+      class="equipment-image"
+      [style]="equipmentImageStyle"
+      [style.width.px]="dimensions"
+      [style.height.px]="dimensions">
       <img
-        [src]="set.imageUrl"
+        [src]="equipment.imageUrl"
         [width]="dimensions"
         [height]="dimensions"
         alt="" />
     </div>
 
     <!-- Info -->
-    <div class="set-info">
+    <div class="equipment-info">
       @if (equippedPieces) {
         <span class="equipped-pieces">
           ({{ equippedPieces }})
         </span>
       }
 
-      <span class="set-name">
-        {{ set.name }}
+      <span class="equipment-name">
+        {{ equipment.name }}
       </span>
+
+      @if (showAdditionalInfo && (rarity || subType)) {
+        <p class="equipment-metadata">
+          @if (rarity) {
+            <img
+              [src]="rarity.imageUrl"
+              [alt]="rarity.label"
+              [title]="rarity.label"
+              height="20">
+          }
+
+          @if (rarity && subType) {
+            <span class="separator">|</span>
+          }
+
+          @if (subType) {
+            <img
+              [src]="subType.imageUrl"
+              [alt]="subType.label"
+              [title]="subType.label"
+              height="20">
+          }
+        </p>
+      }
     </div>
 
     <!-- Effect / Equipped By trigger -->
     @if (showExpandArrow) {
       <button
-        type="button"
         class="expandable-arrow pointer collapsed"
         data-bs-toggle="collapse"
         [attr.data-bs-target]="collapseTarget">
@@ -56,16 +80,25 @@
       </button>
     }
 
+    <!-- Secondary stat -->
+    @if (showAdditionalInfo && equipment.secondaryStat) {
+      <div class="equipment-stat">
+        <b>{{ equipment.secondaryStat }}</b>
+      </div>
+    }
+
     <!-- Effect -->
     @if (hasBoxEffect) {
       <div
-        class="set-effect collapse"
+        class="equipment-effect collapse"
         [id]="effectId"
-        data-bs-parent="#sets-container">
+        data-bs-parent="#equipments-container">
 
-        @for (eff of setEffectsList; track eff.label) {
+        @for (eff of effectList; track $index) {
           <div class="effect-item">
-            <b class="effect-label">{{ eff.label }}:</b>
+            @if (eff.label) {
+              <b class="effect-label">{{ eff.label }}:</b>
+            }
             <span [innerHTML]="eff.formattedDescription"></span>
           </div>
         }
@@ -77,7 +110,7 @@
       <div
         class="equipped-by collapse"
         [id]="equippedById"
-        data-bs-parent="#sets-container">
+        data-bs-parent="#equipments-container">
 
         <div class="equipped-characters">
           @for (char of equippedCharacters; track char) {
@@ -94,9 +127,9 @@
 }
 
 <!-- Effect popover -->
-<ng-template #setEffectPopover>
-  <div class="set-effect">
-    @for (eff of setEffectsList; track eff.label) {
+<ng-template #equipmentEffectPopover>
+  <div class="equipmentequipment-effect">
+    @for (eff of effectList; track eff.label) {
       <div class="effect-item">
         <b class="effect-label">
           {{ eff.label }}:

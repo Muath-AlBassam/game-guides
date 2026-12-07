@@ -49,12 +49,13 @@
             'col-md-6': !isMobile() && loadout.weapons.length > 1,
             'col-md-12': isMobile() || loadout.weapons.length == 1,
           }">
-            <app-weapon-details
-              [weaponName]="weapon.name"
+            <app-equipment-details
+              [name]="weapon.name"
+              [type]="'WEAPON'"
               [showAdditionalInfo]="false"
               [dimensions]="simpleView ? 50 : 80"
               [backgroundStyle]="simpleView ? 'fade' : 'solid'">
-            </app-weapon-details>
+            </app-equipment-details>
           </div>
         }
       </div>
@@ -74,12 +75,14 @@
             'col-md-6': !isMobile() && loadout.sets.length > 2,
             'col-md-12': isMobile() || loadout.sets.length <= 2,
           }">
-            <app-set-details
-              [setName]="set.name"
+            <app-equipment-details
+              [name]="set.name"
+              [type]="'SET'"
+              [showAdditionalInfo]="false"
               [equippedPieces]="set.equippedPieces"
               [dimensions]="simpleView ? 50 : 80"
               [backgroundStyle]="simpleView ? 'fade' : 'solid'">
-            </app-set-details>
+            </app-equipment-details>
           </div>
         }
       </div>

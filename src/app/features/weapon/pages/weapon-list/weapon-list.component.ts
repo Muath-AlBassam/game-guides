@@ -1,9 +1,10 @@
 import { Component, OnInit } from '@angular/core';
-import { WeaponsService } from '@shared/api/weapons.service';
 import { GameUtils } from '@shared/utils/game-utils';
 import { GamesService } from '@shared/api/games.service';
-import { WeaponModel } from '@shared/models/weapon.model';
 import { BreadcrumbsService } from '@shared/services/breadcrumbs.service';
+import { EquipmentModel } from '@shared/models/equipment.model';
+import { EquipmentService } from '@shared/api/equipment.service';
+import { Constants } from '@shared/utils/constants';
 
 @Component({
   selector: 'app-weapon-list',
@@ -12,8 +13,8 @@ import { BreadcrumbsService } from '@shared/services/breadcrumbs.service';
 })
 export class WeaponListComponent implements OnInit {
 
-  allWeapons: WeaponModel[] = [];
-  weapons: WeaponModel[] = [];
+  allWeapons: EquipmentModel[] = [];
+  weapons: EquipmentModel[] = [];
 
   weaponsLabel: string = '';
   // search
@@ -22,7 +23,7 @@ export class WeaponListComponent implements OnInit {
   typeValue: string = '';
 
   constructor(
-    private weaponsService: WeaponsService,
+    private equipmentService: EquipmentService,
     private gamesService: GamesService,
     private breadcrumbsService: BreadcrumbsService,
   ) {}
@@ -35,7 +36,7 @@ export class WeaponListComponent implements OnInit {
   }
 
   loadWeapons(): void {
-    this.allWeapons = this.weaponsService.getAll();
+    this.allWeapons = this.equipmentService.getByType(Constants.EQUIPMENT_TYPE.WEAPON);
     this.weapons = this.allWeapons;
   }
 
@@ -69,5 +70,4 @@ export class WeaponListComponent implements OnInit {
     this.typeValue = '';
     this.weapons = this.allWeapons;
   }
-
 }

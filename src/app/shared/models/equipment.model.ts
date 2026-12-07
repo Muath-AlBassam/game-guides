@@ -1,20 +1,23 @@
 import { SafeHtml } from "@angular/platform-browser";
 
-export interface SetModel {
+export interface EquipmentModel {
   gameCode: string;
   code: string;
   name: string;
-  category: string;
+  type: string;
+  subType: string;
+  secondaryStat: string;
   imageUrl: string;
   rarity: string;
-  effects: SetEffectModel[];
+  effects: EquipmentEffectModel[];
 }
 
-export interface SetEffectModel {
+export interface EquipmentEffectModel {
   gameCode: string;
-  setCode: string;
+  equipmentCode: string;
+  type: string;
   label: string;
-  requiredPiece: string;
+  effectCondition: string;
   description: string;
   formattedDescription?: SafeHtml
 }

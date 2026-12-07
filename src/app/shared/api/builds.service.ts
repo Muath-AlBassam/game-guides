@@ -68,7 +68,7 @@ export class BuildsService {
       .find(b => b.gameCode == gameCode && b.character == characterName);
   }
 
-  getEquippedBy(name: string, type: 'WEAPON' | 'SET'): string[] {
+  getEquippedBy(name: string, type: string): string[] {
     const gameCode = this.store.get(StoreKeys.GAME_CODE);
     return this.flatList
       .filter(b => b.gameCode == gameCode && b.type == type && b.name == name)

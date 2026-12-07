@@ -28,10 +28,10 @@ import { TeamInfoComponent } from './features/team/components/team-info/team-inf
 import { TeamListComponent } from './features/team/pages/team-list/team-list.component';
 import { TeamDetailsComponent } from './features/team/pages/team-details/team-details.component';
 import { TeamNotesComponent } from './features/team/components/team-notes/team-notes.component';
-import { SetDetailsComponent } from './features/set/components/set-details/set-details.component';
+import { EquipmentListComponent } from './features/equipment/pages/equipment-list/equipment-list.component';
+import { EquipmentDetailsComponent } from './features/equipment/components/equipment-details/equipment-details.component';
 import { SetListComponent } from './features/set/pages/set-list/set-list.component';
 import { WeaponListComponent } from './features/weapon/pages/weapon-list/weapon-list.component';
-import { WeaponDetailsComponent } from './features/weapon/components/weapon-details/weapon-details.component';
 import { LoaderComponent } from '@shared/components/loader/loader.component';
 import { ButtonGroupComponent } from '@shared/components/button-group/button-group.component';
 import { SearchComponent } from '@shared/components/search/search.component';
@@ -74,10 +74,10 @@ import { MatTabsModule } from '@angular/material/tabs';
     TeamListComponent,
     TeamDetailsComponent,
     TeamNotesComponent,
-    SetDetailsComponent,
     SetListComponent,
     WeaponListComponent,
-    WeaponDetailsComponent,
+    EquipmentDetailsComponent,
+    EquipmentListComponent,
     LoaderComponent,
     ButtonGroupComponent,
     SearchComponent,

@@ -57,4 +57,9 @@ export class Constants {
       SET_CATEGORY: 'SET_CATEGORY',
       TEAM_CATEGORY: 'TEAM_CATEGORY'
     }
+
+    static EQUIPMENT_TYPE = {
+      WEAPON: 'WEAPON',
+      SET: 'SET'
+    }
 }

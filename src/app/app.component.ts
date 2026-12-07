@@ -5,9 +5,8 @@ import { BuildsService } from '@shared/api/builds.service';
 import { CharactersService } from '@shared/api/characters.service';
 import { NotesService } from '@shared/api/notes.service';
 import { PetsService } from '@shared/api/pets.service';
-import { SetsService } from '@shared/api/sets.service';
+import { EquipmentService } from '@shared/api/equipment.service';
 import { TeamsService } from '@shared/api/teams.service';
-import { WeaponsService } from '@shared/api/weapons.service';
 import { LookupsService } from '@shared/api/lookups.service';
 import { NavigationStart, Router } from '@angular/router';
 import { filter } from 'rxjs';
@@ -31,8 +30,7 @@ export class AppComponent implements OnInit {
     private lookupsService: LookupsService,
     private notesService: NotesService,
     private charactersService: CharactersService,
-    private weaponsService: WeaponsService,
-    private setsService: SetsService,
+    private equipmentService: EquipmentService,
     private buildsService: BuildsService,
     private petsService: PetsService,
     private teamsService: TeamsService,

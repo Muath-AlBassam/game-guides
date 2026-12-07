@@ -1,14 +1,14 @@
 import { Component, OnInit } from '@angular/core';
-import { SetsService } from '@shared/api/sets.service';
 import { GameUtils } from '@shared/utils/game-utils';
 import { Utils } from '@shared/utils/utils';
 import { GamesService } from '@shared/api/games.service';
-import { SetModel } from '@shared/models/set.model';
 import { ListByCategoryModel } from '@shared/models/list-by-category.model';
 import { LookupModel } from '@shared/models/lookup.model';
 import { LookupsService } from '@shared/api/lookups.service';
 import { Constants } from '@shared/utils/constants';
 import { BreadcrumbsService } from '@shared/services/breadcrumbs.service';
+import { EquipmentService } from '@shared/api/equipment.service';
+import { EquipmentModel } from '@shared/models/equipment.model';
 
 @Component({
   selector: 'app-set-list',
@@ -17,8 +17,8 @@ import { BreadcrumbsService } from '@shared/services/breadcrumbs.service';
 })
 export class SetListComponent implements OnInit {
 
-  allSets: SetModel[] = [];
-  groupedSetsList: ListByCategoryModel<SetModel>[] = [];
+  allSets: EquipmentModel[] = [];
+  groupedSetsList: ListByCategoryModel<EquipmentModel>[] = [];
   categories: LookupModel[] = [];
   
   count: number = 0;
@@ -27,7 +27,7 @@ export class SetListComponent implements OnInit {
   searchValue: string = '';
 
   constructor(
-    private setsService: SetsService,
+    private equipmentService: EquipmentService,
     private gamesService: GamesService,
     private lookupsService: LookupsService,
     private breadcrumbsService: BreadcrumbsService,
@@ -43,7 +43,7 @@ export class SetListComponent implements OnInit {
   }
 
   loadSets(): void {
-    this.allSets = this.setsService.getAll();
+    this.allSets = this.equipmentService.getByType(Constants.EQUIPMENT_TYPE.SET);
   }
 
   loadCategories(): void {
@@ -56,15 +56,15 @@ export class SetListComponent implements OnInit {
   }
 
   filterList(): void {
-    const filteredList: SetModel[] = this.allSets.filter(s => {
-      return s.name.toLowerCase().includes(this.searchValue.trim().toLowerCase());
+    const filteredList: EquipmentModel[] = this.allSets.filter(e => {
+      return e.name.toLowerCase().includes(this.searchValue.trim().toLowerCase());
     });
     this.count = filteredList.length;
     this.mapToCategoryList(filteredList);
   }
 
-  mapToCategoryList(setList: SetModel[]): void {
-    this.groupedSetsList = Utils.groupByLookup(setList, this.categories, 'category')
+  mapToCategoryList(equipmentList: EquipmentModel[]): void {
+    this.groupedSetsList = Utils.groupByLookup(equipmentList, this.categories, 'subType')
     this.showCategoryLabel = this.groupedSetsList.length > 1;
   }
 }
