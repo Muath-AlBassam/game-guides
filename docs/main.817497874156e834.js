@@ -946,11 +946,11 @@ function CharacterBuildComponent_Conditional_0_Conditional_0_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeater"](ctx_r2.buildmd.loadouts);
   }
 }
-function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_For_1_Template(rf, ctx) {
+function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_For_3_Template(rf, ctx) {
   if (rf & 1) {
     const _r4 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵgetCurrentView"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "span", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_For_1_Template_span_click_0_listener() {
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵlistener"]("click", function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_For_3_Template_span_click_0_listener() {
       const $index_r5 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrestoreView"](_r4).$index;
       const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"](4);
       return _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵresetView"](ctx_r2.currentLoadoutIndex = $index_r5);
@@ -966,35 +966,35 @@ function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_For_1
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtextInterpolate1"](" ", $index_r5 + 1, " ");
   }
 }
-function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_Template(rf, ctx) {
+function CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeaterCreate"](0, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_For_1_Template, 2, 4, "span", 6, _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeaterTrackByIndex"]);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "span", 5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1, "Loadouts: ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeaterCreate"](2, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_For_3_Template, 2, 4, "span", 6, _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeaterTrackByIndex"]);
   }
   if (rf & 2) {
     const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"](3);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeater"](ctx_r2.buildmd.loadouts);
   }
 }
 function CharacterBuildComponent_Conditional_0_Conditional_1_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "span", 5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](1, "Loadouts: ");
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](2, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_2_Template, 2, 0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementContainer"](3, 4);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Conditional_1_Conditional_0_Template, 4, 0);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementContainer"](1, 4);
   }
   if (rf & 2) {
     const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"](2);
     const loadoutTemplate_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵreference"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](2, ctx_r2.buildmd.loadouts.length > 1 ? 2 : -1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵconditional"](0, ctx_r2.buildmd.loadouts.length > 1 ? 0 : -1);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngTemplateOutlet", loadoutTemplate_r2)("ngTemplateOutletContext", _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpureFunction1"](3, _c0, ctx_r2.buildmd.loadouts[ctx_r2.currentLoadoutIndex]));
   }
 }
 function CharacterBuildComponent_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Conditional_0_Template, 3, 2, "mat-tab-group", 1)(1, CharacterBuildComponent_Conditional_0_Conditional_1_Template, 4, 5);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Conditional_0_Template, 3, 2, "mat-tab-group", 1)(1, CharacterBuildComponent_Conditional_0_Conditional_1_Template, 2, 5);
   }
   if (rf & 2) {
     const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
@@ -1035,9 +1035,9 @@ function CharacterBuildComponent_ng_template_1_For_6_Template(rf, ctx) {
     const weapon_r6 = ctx.$implicit;
     const loadout_r7 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]().loadout;
     const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpureFunction2"](6, _c3, !ctx_r2.isMobile() && loadout_r7.weapons.length > 1, ctx_r2.isMobile() || loadout_r7.weapons.length == 1));
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpureFunction2"](7, _c3, !ctx_r2.isMobile() && loadout_r7.weapons.length > 1, ctx_r2.isMobile() || loadout_r7.weapons.length == 1));
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("name", weapon_r6.name)("type", "WEAPON")("showAdditionalInfo", false)("dimensions", ctx_r2.simpleView ? 50 : 80)("backgroundStyle", ctx_r2.simpleView ? "fade" : "solid");
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("name", weapon_r6.name)("type", "WEAPON")("showAdditionalInfo", false)("equippedValue", weapon_r6.level)("dimensions", ctx_r2.simpleView ? 50 : 80)("backgroundStyle", ctx_r2.simpleView ? "fade" : "solid");
   }
 }
 function CharacterBuildComponent_ng_template_1_Conditional_8_Template(rf, ctx) {
@@ -1067,7 +1067,7 @@ function CharacterBuildComponent_ng_template_1_Conditional_9_Template(rf, ctx) {
 function CharacterBuildComponent_ng_template_1_For_12_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "div", 8);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelement"](1, "app-equipment-details", 16);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelement"](1, "app-equipment-details", 14);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -1076,7 +1076,7 @@ function CharacterBuildComponent_ng_template_1_For_12_Template(rf, ctx) {
     const ctx_r2 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpureFunction2"](7, _c3, !ctx_r2.isMobile() && loadout_r7.sets.length > 2, ctx_r2.isMobile() || loadout_r7.sets.length <= 2));
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("name", set_r8.name)("type", "SET")("showAdditionalInfo", false)("equippedPieces", set_r8.equippedPieces)("dimensions", ctx_r2.simpleView ? 50 : 80)("backgroundStyle", ctx_r2.simpleView ? "fade" : "solid");
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("name", set_r8.name)("type", "SET")("showAdditionalInfo", false)("equippedValue", set_r8.equippedPieces)("dimensions", ctx_r2.simpleView ? 50 : 80)("backgroundStyle", ctx_r2.simpleView ? "fade" : "solid");
   }
 }
 function CharacterBuildComponent_ng_template_1_Template(rf, ctx) {
@@ -1084,7 +1084,7 @@ function CharacterBuildComponent_ng_template_1_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "div", 8)(1, "div", 9);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](2, CharacterBuildComponent_ng_template_1_Conditional_2_Template, 2, 1, "span", 10)(3, CharacterBuildComponent_ng_template_1_Conditional_3_Template, 2, 1);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](4, "div", 11);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeaterCreate"](5, CharacterBuildComponent_ng_template_1_For_6_Template, 2, 9, "div", 8, _forTrack0);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵrepeaterCreate"](5, CharacterBuildComponent_ng_template_1_For_6_Template, 2, 10, "div", 8, _forTrack0);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()();
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](7, "div", 12);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](8, CharacterBuildComponent_ng_template_1_Conditional_8_Template, 2, 1, "span", 10)(9, CharacterBuildComponent_ng_template_1_Conditional_9_Template, 2, 1);
@@ -1154,7 +1154,7 @@ let CharacterBuildComponent = /*#__PURE__*/(() => {
         },
         decls: 3,
         vars: 1,
-        consts: [["loadoutTemplate", ""], [1, "gagu-tab", 3, "hide-tab-header"], [1, "gagu-tab"], [3, "label"], [3, "ngTemplateOutlet", "ngTemplateOutletContext"], [2, "color", "grey"], [1, "loadout-number", 3, "ngClass"], [1, "loadout-number", 3, "click", "ngClass"], [3, "ngClass"], [1, "weapon-block"], [1, "label"], [1, "row"], [1, "set-block"], [1, "content-header", 2, "margin-top", "10px"], [3, "name", "type", "showAdditionalInfo", "dimensions", "backgroundStyle"], [1, "content-header"], [3, "name", "type", "showAdditionalInfo", "equippedPieces", "dimensions", "backgroundStyle"]],
+        consts: [["loadoutTemplate", ""], [1, "gagu-tab", 3, "hide-tab-header"], [1, "gagu-tab"], [3, "label"], [3, "ngTemplateOutlet", "ngTemplateOutletContext"], [2, "color", "grey"], [1, "loadout-number", 3, "ngClass"], [1, "loadout-number", 3, "click", "ngClass"], [3, "ngClass"], [1, "weapon-block"], [1, "label"], [1, "row"], [1, "set-block"], [1, "content-header", 2, "margin-top", "10px"], [3, "name", "type", "showAdditionalInfo", "equippedValue", "dimensions", "backgroundStyle"], [1, "content-header"]],
         template: function CharacterBuildComponent_Template(rf, ctx) {
           if (rf & 1) {
             _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](0, CharacterBuildComponent_Conditional_0_Template, 2, 1)(1, CharacterBuildComponent_ng_template_1_Template, 13, 5, "ng-template", null, 0, _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplateRefExtractor"]);
@@ -2958,7 +2958,7 @@ function EquipmentDetailsComponent_Conditional_0_Conditional_4_Template(rf, ctx)
   if (rf & 2) {
     const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵnextContext"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtextInterpolate1"](" (", ctx_r0.equippedPieces, ") ");
+    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtextInterpolate1"](" (", ctx_r0.equippedValue, ") ");
   }
 }
 function EquipmentDetailsComponent_Conditional_0_Conditional_7_Conditional_1_Template(rf, ctx) {
@@ -3113,7 +3113,7 @@ function EquipmentDetailsComponent_Conditional_0_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵproperty"]("src", ctx_r0.equipment.imageUrl, _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵsanitizeUrl"])("width", ctx_r0.dimensions)("height", ctx_r0.dimensions);
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵconditional"](4, ctx_r0.equippedPieces ? 4 : -1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵconditional"](4, ctx_r0.equippedValue ? 4 : -1);
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtextInterpolate1"](" ", ctx_r0.equipment.name, " ");
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"]();
@@ -3165,7 +3165,7 @@ let EquipmentDetailsComponent = /*#__PURE__*/(() => {
       this.lookupsService = lookupsService;
       this.Utils = _shared_utils_utils__WEBPACK_IMPORTED_MODULE_1__.Utils;
       this.UUID = _shared_utils_utils__WEBPACK_IMPORTED_MODULE_1__.Utils.generateUUID();
-      this.equippedPieces = null;
+      this.equippedValue = null;
       this.showAdditionalInfo = true;
       this.showEquippedBy = false;
       this.effectStyle = 'popover';
@@ -3191,16 +3191,28 @@ let EquipmentDetailsComponent = /*#__PURE__*/(() => {
         this.effectList = [];
         return;
       }
-      this.effectList = this.filterSetEffects().map(effect => {
+      this.effectList = this.filterEquipmentEffects().map(effect => {
         effect.formattedDescription = this.textUtils.colorize(effect.description, this.equipment.gameCode);
         return effect;
       });
     }
-    filterSetEffects() {
-      if (!this.equippedPieces || this.type == _shared_utils_constants__WEBPACK_IMPORTED_MODULE_0__.Constants.EQUIPMENT_TYPE.WEAPON) {
+    filterEquipmentEffects() {
+      if (!this.equippedValue) {
         return this.equipment.effects;
       }
-      const equippedPieces = this.equippedPieces.split(',');
+      if (this.type == _shared_utils_constants__WEBPACK_IMPORTED_MODULE_0__.Constants.EQUIPMENT_TYPE.WEAPON) {
+        return this.filterWeaponEffects();
+      }
+      if (this.type == _shared_utils_constants__WEBPACK_IMPORTED_MODULE_0__.Constants.EQUIPMENT_TYPE.SET) {
+        return this.filterSetEffects();
+      }
+      return [];
+    }
+    filterWeaponEffects() {
+      return this.equipment.effects.filter(effect => effect.effectCondition == this.equippedValue);
+    }
+    filterSetEffects() {
+      const equippedPieces = this.equippedValue ? this.equippedValue.split(',') : [];
       return this.equipment.effects.filter(effect => equippedPieces.some(equippedPieceCode => {
         if (_shared_utils_utils__WEBPACK_IMPORTED_MODULE_1__.Utils.isNumber(equippedPieceCode) && _shared_utils_utils__WEBPACK_IMPORTED_MODULE_1__.Utils.isNumber(effect.effectCondition)) {
           return Number(effect.effectCondition) <= Number(equippedPieceCode);
@@ -3271,7 +3283,7 @@ let EquipmentDetailsComponent = /*#__PURE__*/(() => {
         inputs: {
           name: "name",
           type: "type",
-          equippedPieces: "equippedPieces",
+          equippedValue: "equippedValue",
           showAdditionalInfo: "showAdditionalInfo",
           showEquippedBy: "showEquippedBy",
           effectStyle: "effectStyle",
@@ -3280,7 +3292,7 @@ let EquipmentDetailsComponent = /*#__PURE__*/(() => {
         },
         decls: 3,
         vars: 1,
-        consts: [["equipmentEffectPopover", ""], ["popoverClass", "gagu-popover", "container", "body", 1, "equipment-container", 3, "ngClass", "--rarity-color", "--equipment-dimension", "ngbPopover", "popoverTitle", "disablePopover"], ["popoverClass", "gagu-popover", "container", "body", 1, "equipment-container", 3, "ngClass", "ngbPopover", "popoverTitle", "disablePopover"], [1, "equipment-image"], ["alt", "", 3, "src", "width", "height"], [1, "equipment-info"], [1, "equipped-pieces"], [1, "equipment-name"], [1, "equipment-metadata"], ["data-bs-toggle", "collapse", 1, "expandable-arrow", "pointer", "collapsed"], [1, "equipment-stat"], ["data-bs-parent", "#equipments-container", 1, "equipment-effect", "collapse", 3, "id"], ["data-bs-parent", "#equipments-container", 1, "equipped-by", "collapse", 3, "id"], ["height", "20", 3, "src", "alt", "title"], [1, "separator"], ["src", "assets/svg/arrow-down.svg", "width", "20", "height", "20", "alt", ""], [1, "effect-item"], [1, "effect-label"], [3, "innerHTML"], [1, "equipped-characters"], [3, "styles", "characterName", "dimensions"], [1, "equipmentequipment-effect"]],
+        consts: [["equipmentEffectPopover", ""], ["popoverClass", "gagu-popover", "container", "body", 1, "equipment-container", 3, "ngClass", "--rarity-color", "--equipment-dimension", "ngbPopover", "popoverTitle", "disablePopover"], ["popoverClass", "gagu-popover", "container", "body", 1, "equipment-container", 3, "ngClass", "ngbPopover", "popoverTitle", "disablePopover"], [1, "equipment-image"], ["alt", "", 3, "src", "width", "height"], [1, "equipment-info"], [1, "equipped-value"], [1, "equipment-name"], [1, "equipment-metadata"], ["data-bs-toggle", "collapse", 1, "expandable-arrow", "pointer", "collapsed"], [1, "equipment-stat"], ["data-bs-parent", "#equipments-container", 1, "equipment-effect", "collapse", 3, "id"], ["data-bs-parent", "#equipments-container", 1, "equipped-by", "collapse", 3, "id"], ["height", "20", 3, "src", "alt", "title"], [1, "separator"], ["src", "assets/svg/arrow-down.svg", "width", "20", "height", "20", "alt", ""], [1, "effect-item"], [1, "effect-label"], [3, "innerHTML"], [1, "equipped-characters"], [3, "styles", "characterName", "dimensions"], [1, "equipmentequipment-effect"]],
         template: function EquipmentDetailsComponent_Template(rf, ctx) {
           if (rf & 1) {
             _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtemplate"](0, EquipmentDetailsComponent_Conditional_0_Template, 12, 29, "div", 1)(1, EquipmentDetailsComponent_ng_template_1_Template, 3, 0, "ng-template", null, 0, _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtemplateRefExtractor"]);
@@ -3290,7 +3302,7 @@ let EquipmentDetailsComponent = /*#__PURE__*/(() => {
           }
         },
         dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_8__.NgClass, _ng_bootstrap_ng_bootstrap__WEBPACK_IMPORTED_MODULE_9__.NgbPopover, _character_components_character_image_character_image_component__WEBPACK_IMPORTED_MODULE_6__.CharacterImageComponent],
-        styles: [".equipment-container[_ngcontent-%COMP%] {\n  border: 2px solid #484950;\n  display: grid;\n  align-items: center;\n}\n.equipment-container.expandable[_ngcontent-%COMP%] {\n  grid-template-rows: auto auto auto;\n  grid-template-columns: calc(var(--equipment-dimension) + 10px) minmax(0, 1fr) 50px;\n}\n.equipment-container[_ngcontent-%COMP%]:not(.expandable) {\n  grid-template-rows: auto;\n  grid-template-columns: calc(var(--equipment-dimension) + 10px) minmax(0, 1fr);\n}\n\n.equipment-container__none[_ngcontent-%COMP%] {\n  background-color: #2c2d33;\n}\n\n.equipment-container__solid[_ngcontent-%COMP%] {\n  background-color: #36373d;\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-image[_ngcontent-%COMP%] {\n  width: var(--equipment-dimension);\n  height: var(--equipment-dimension);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  grid-column: 1;\n  grid-row: 1;\n}\n.equipment-container__solid[_ngcontent-%COMP%]   .equipment-image[_ngcontent-%COMP%] {\n  background-color: #2c2d33;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-image[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n  width: 95%;\n  height: 95%;\n  object-fit: contain;\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%] {\n  min-width: 0;\n  display: flex;\n  align-items: center;\n  grid-column: 2;\n  grid-row: 1;\n}\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]:has(.equipment-metadata) {\n  display: grid;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipment-name[_ngcontent-%COMP%] {\n  font-weight: bold;\n  \n\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  padding-inline-end: 5px;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipment-metadata[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 5px;\n  font-size: 15px;\n  line-height: 25px;\n  margin-top: 10px;\n  margin-bottom: 0;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipment-metadata[_ngcontent-%COMP%]   .separator[_ngcontent-%COMP%] {\n  position: relative;\n  top: -2px;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-stat[_ngcontent-%COMP%] {\n  background-color: #484950;\n  border-top: 2px solid #484950;\n  padding: 2px 5px;\n  width: 100%;\n  grid-row: 2;\n  grid-column: 1 / span 3;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipped-pieces[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  color: hsla(0, 0%, 100%, .75);\n  margin-inline-start: 5px;\n  padding-inline-end: 5px;\n}\n\n\n\n.expandable-arrow[_ngcontent-%COMP%] {\n  width: 100%;\n  height: 100%;\n  padding: 0;\n  border: 0;\n  background: transparent;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  grid-column: 3;\n  grid-row: 1;\n}\n\n.expandable-arrow[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n  transition: transform 0.2s ease;\n}\n\n.expandable-arrow[_ngcontent-%COMP%]:not(.collapsed)   img[_ngcontent-%COMP%] {\n  transform: rotate(180deg);\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-effect[_ngcontent-%COMP%], .equipment-container[_ngcontent-%COMP%]   .equipped-by[_ngcontent-%COMP%] {\n  width: 100%;\n  background-color: var(--background-color);\n  border-top: 2px solid #484950;\n  padding: 2px 5px;\n  grid-column: 1 / -1;\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]:not(:has(.equipment-stat))   .equipment-effect[_ngcontent-%COMP%] {\n  grid-row: 2;\n}\n.equipment-container[_ngcontent-%COMP%]:not(:has(.equipment-stat))   .equipped-by[_ngcontent-%COMP%] {\n  grid-row: 3;\n}\n\n.equipment-container[_ngcontent-%COMP%]:has(.equipment-stat)   .equipment-effect[_ngcontent-%COMP%] {\n  grid-row: 3;\n}\n.equipment-container[_ngcontent-%COMP%]:has(.equipment-stat)   .equipped-by[_ngcontent-%COMP%] {\n  grid-row: 4;\n}\n\n\n\n.equipment-effect[_ngcontent-%COMP%]   .effect-item[_ngcontent-%COMP%]:not(:first-child) {\n  margin-top: 5px;\n  padding-top: 5px;\n  border-top: 1px solid rgba(255, 255, 255, 0.2);\n}\n\n.equipment-effect[_ngcontent-%COMP%]   .effect-label[_ngcontent-%COMP%] {\n  margin-inline-end: 10px;\n  text-decoration: underline;\n}\n\n\n\n.equipped-characters[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap;\n}"]
+        styles: [".equipment-container[_ngcontent-%COMP%] {\n  border: 2px solid #484950;\n  display: grid;\n  align-items: center;\n}\n.equipment-container.expandable[_ngcontent-%COMP%] {\n  grid-template-rows: auto auto auto;\n  grid-template-columns: calc(var(--equipment-dimension) + 10px) minmax(0, 1fr) 50px;\n}\n.equipment-container[_ngcontent-%COMP%]:not(.expandable) {\n  grid-template-rows: auto;\n  grid-template-columns: calc(var(--equipment-dimension) + 10px) minmax(0, 1fr);\n}\n\n.equipment-container__none[_ngcontent-%COMP%] {\n  background-color: #2c2d33;\n}\n\n.equipment-container__solid[_ngcontent-%COMP%] {\n  background-color: #36373d;\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-image[_ngcontent-%COMP%] {\n  width: var(--equipment-dimension);\n  height: var(--equipment-dimension);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  grid-column: 1;\n  grid-row: 1;\n}\n.equipment-container__solid[_ngcontent-%COMP%]   .equipment-image[_ngcontent-%COMP%] {\n  background-color: #2c2d33;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-image[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n  width: 95%;\n  height: 95%;\n  object-fit: contain;\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%] {\n  min-width: 0;\n  display: flex;\n  align-items: center;\n  grid-column: 2;\n  grid-row: 1;\n}\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]:has(.equipment-metadata) {\n  display: grid;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipment-name[_ngcontent-%COMP%] {\n  font-weight: bold;\n  \n\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  padding-inline-end: 5px;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipment-metadata[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 5px;\n  font-size: 15px;\n  line-height: 25px;\n  margin-top: 10px;\n  margin-bottom: 0;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipment-metadata[_ngcontent-%COMP%]   .separator[_ngcontent-%COMP%] {\n  position: relative;\n  top: -2px;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-stat[_ngcontent-%COMP%] {\n  background-color: #484950;\n  border-top: 2px solid #484950;\n  padding: 2px 5px;\n  width: 100%;\n  grid-row: 2;\n  grid-column: 1 / span 3;\n}\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-info[_ngcontent-%COMP%]   .equipped-value[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  color: hsla(0, 0%, 100%, .75);\n  margin-inline-start: 5px;\n  padding-inline-end: 5px;\n}\n\n\n\n.expandable-arrow[_ngcontent-%COMP%] {\n  width: 100%;\n  height: 100%;\n  padding: 0;\n  border: 0;\n  background: transparent;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  grid-column: 3;\n  grid-row: 1;\n}\n\n.expandable-arrow[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n  transition: transform 0.2s ease;\n}\n\n.expandable-arrow[_ngcontent-%COMP%]:not(.collapsed)   img[_ngcontent-%COMP%] {\n  transform: rotate(180deg);\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]   .equipment-effect[_ngcontent-%COMP%], .equipment-container[_ngcontent-%COMP%]   .equipped-by[_ngcontent-%COMP%] {\n  width: 100%;\n  background-color: var(--background-color);\n  border-top: 2px solid #484950;\n  padding: 2px 5px;\n  grid-column: 1 / -1;\n}\n\n\n\n.equipment-container[_ngcontent-%COMP%]:not(:has(.equipment-stat))   .equipment-effect[_ngcontent-%COMP%] {\n  grid-row: 2;\n}\n.equipment-container[_ngcontent-%COMP%]:not(:has(.equipment-stat))   .equipped-by[_ngcontent-%COMP%] {\n  grid-row: 3;\n}\n\n.equipment-container[_ngcontent-%COMP%]:has(.equipment-stat)   .equipment-effect[_ngcontent-%COMP%] {\n  grid-row: 3;\n}\n.equipment-container[_ngcontent-%COMP%]:has(.equipment-stat)   .equipped-by[_ngcontent-%COMP%] {\n  grid-row: 4;\n}\n\n\n\n.equipment-effect[_ngcontent-%COMP%]   .effect-item[_ngcontent-%COMP%]:not(:first-child) {\n  margin-top: 5px;\n  padding-top: 5px;\n  border-top: 1px solid rgba(255, 255, 255, 0.2);\n}\n\n.equipment-effect[_ngcontent-%COMP%]   .effect-label[_ngcontent-%COMP%] {\n  margin-inline-end: 10px;\n  text-decoration: underline;\n}\n\n\n\n.equipped-characters[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap;\n}"]
       });
     }
   }
@@ -4951,7 +4963,8 @@ let BuildsService = /*#__PURE__*/(() => {
             return {
               id: id,
               weapons: val.filter(w => w.type === 'WEAPON' && w.loadout == id)?.map(w => ({
-                name: w.name
+                name: w.name,
+                level: String(w['level'])
               })),
               sets: val.filter(s => s.type === 'SET' && s.loadout == id)?.map(s => ({
                 name: s.name,

@@ -85,7 +85,7 @@
   grid-column: 1 / span 3;
 }
 
-.equipment-container .equipment-info .equipped-pieces {
+.equipment-container .equipment-info .equipped-value {
   flex-shrink: 0;
   color: hsla(0, 0%, 100%, .75);
   margin-inline-start: 5px;

@@ -20,7 +20,7 @@ export class EquipmentDetailsComponent implements OnInit {
 
   @Input() name!: string;
   @Input() type!: string;
-  @Input() equippedPieces: string | null = null;
+  @Input() equippedValue: string | null = null;
   @Input() showAdditionalInfo: boolean = true;
   @Input() showEquippedBy = false;
   @Input() effectStyle: 'popover' | 'box' = 'popover';
@@ -57,7 +57,7 @@ export class EquipmentDetailsComponent implements OnInit {
       this.effectList = [];
       return;
     }
-    this.effectList = this.filterSetEffects()
+    this.effectList = this.filterEquipmentEffects()
       .map(effect => {
         effect.formattedDescription = this.textUtils.colorize(
           effect.description,
@@ -67,11 +67,26 @@ export class EquipmentDetailsComponent implements OnInit {
       });
   }
 
-  private filterSetEffects(): EquipmentEffectModel[] {
-    if (!this.equippedPieces || this.type == Constants.EQUIPMENT_TYPE.WEAPON) {
+  private filterEquipmentEffects(): EquipmentEffectModel[] {
+    if (!this.equippedValue) {
       return this.equipment.effects;
     }
-    const equippedPieces = this.equippedPieces.split(',')
+    if (this.type == Constants.EQUIPMENT_TYPE.WEAPON) {
+      return this.filterWeaponEffects();
+    }
+    if (this.type == Constants.EQUIPMENT_TYPE.SET) {
+      return this.filterSetEffects();
+    }
+    return [];
+  }
+
+  private filterWeaponEffects(): EquipmentEffectModel[] {
+    return this.equipment.effects
+      .filter((effect: EquipmentEffectModel) =>effect.effectCondition == this.equippedValue);
+  }
+
+  private filterSetEffects(): EquipmentEffectModel[] {
+    const equippedPieces = this.equippedValue ? this.equippedValue.split(',') : [];
     return this.equipment.effects.filter((effect: EquipmentEffectModel) =>
       equippedPieces.some(equippedPieceCode => {
         if (Utils.isNumber(equippedPieceCode) && Utils.isNumber(effect.effectCondition)) {

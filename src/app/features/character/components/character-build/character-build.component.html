@@ -13,8 +13,8 @@
       }
     </mat-tab-group>
   } @else if (loadoutStyle == 'number') {
-    <span style="color: grey;">Loadouts: </span>
     @if (buildmd.loadouts.length > 1) {
+      <span style="color: grey;">Loadouts: </span>
       @for (loadout of buildmd.loadouts; track $index) {
         <span
           class="loadout-number"
@@ -53,6 +53,7 @@
               [name]="weapon.name"
               [type]="'WEAPON'"
               [showAdditionalInfo]="false"
+              [equippedValue]="weapon.level"
               [dimensions]="simpleView ? 50 : 80"
               [backgroundStyle]="simpleView ? 'fade' : 'solid'">
             </app-equipment-details>
@@ -79,7 +80,7 @@
               [name]="set.name"
               [type]="'SET'"
               [showAdditionalInfo]="false"
-              [equippedPieces]="set.equippedPieces"
+              [equippedValue]="set.equippedPieces"
               [dimensions]="simpleView ? 50 : 80"
               [backgroundStyle]="simpleView ? 'fade' : 'solid'">
             </app-equipment-details>

@@ -3,7 +3,7 @@ export interface BuildLoadoutModel {
   character: string;
   loadouts: {
     id: string,
-    weapons: { name: string; }[];
+    weapons: { name: string; level: string; }[];
     sets: { name: string; equippedPieces: string; }[];
   }[]
 }

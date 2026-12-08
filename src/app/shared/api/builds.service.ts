@@ -49,7 +49,8 @@ export class BuildsService {
             weapons: val
               .filter((w: any) => w.type === 'WEAPON' && w.loadout == id)
               ?.map((w: any) => ({
-                name: w.name
+                name: w.name,
+                level: String(w['level'])
               })),
             sets: val
               .filter((s: any) => s.type === 'SET' && s.loadout == id)
