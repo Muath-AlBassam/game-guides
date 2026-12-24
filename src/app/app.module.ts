@@ -47,6 +47,7 @@ import { ListByCategoryComponent } from '@shared/components/list-by-category/lis
 import { TeamTagsComponent } from './features/team/components/team-tags/team-tags.component';
 import { ImageDialogComponent } from './shared/components/image-dialog/image-dialog.component';
 import { MatTabsModule } from '@angular/material/tabs';
+import { GaguTagComponent } from './shared/components/gagu-tag/gagu-tag.component';
 
 
 @NgModule({
@@ -89,6 +90,7 @@ import { MatTabsModule } from '@angular/material/tabs';
     ListByCategoryComponent,
     TeamTagsComponent,
     ImageDialogComponent,
+    GaguTagComponent,
   ],
   imports: [
     BrowserModule,

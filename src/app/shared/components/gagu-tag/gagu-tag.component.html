@@ -1,0 +1,6 @@
+<span
+  [class]="'badge hover pointer tag ' + tagClass"
+  [ngClass]="{ 'bg-secondary': !tag['style'] }"
+  [style]="tag['style']">
+  {{ tag.label }}
+</span>
