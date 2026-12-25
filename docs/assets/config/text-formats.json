@@ -115,7 +115,7 @@
       "groupId": 1,
       "title": "EX Special",
       "games": ["ZZZ"],
-      "offset": 9,
+      "offset": 10,
       "regex": "(?<![A-Za-z0-9])zexspecial(?![A-Za-z0-9])",
       "flags": "g",
       "replacement": {
@@ -127,7 +127,7 @@
       "groupId": 1,
       "title": "Special",
       "games": ["ZZZ"],
-      "offset": 7,
+      "offset": 8,
       "regex": "(?<![A-Za-z0-9])zspecial(?![A-Za-z0-9])",
       "flags": "g",
       "replacement": {
@@ -278,6 +278,40 @@
       "replacement": {
         "type": "arrow",
         "direction": "twoway"
+      }
+    },
+
+    {
+      "groupId": 3,
+      "title": "Character Image",
+      "games": ["ALL"],
+      "offset": 2,
+      "regex": "c_(.*?)_c",
+      "flags": "g",
+      "replacement": {
+        "type": "characterImage"
+      }
+    },
+    {
+      "groupId": 3,
+      "title": "Character Image + Name",
+      "games": ["ALL"],
+      "offset": 3,
+      "regex": "cn_(.*?)_cn",
+      "flags": "g",
+      "replacement": {
+        "type": "characterImageName"
+      }
+    },
+    {
+      "groupId": 3,
+      "title": "Character Image as Tooltip",
+      "games": ["ALL"],
+      "offset": 3,
+      "regex": "ca_(.*?)_ca",
+      "flags": "g",
+      "replacement": {
+        "type": "characterTooltip"
       }
     },
 
@@ -671,40 +705,6 @@
         "values": {
           "ALL": "number-color"
         }
-      }
-    },
-
-    {
-      "groupId": 3,
-      "title": "Character Image",
-      "games": ["ALL"],
-      "offset": 2,
-      "regex": "c_(.*?)_c",
-      "flags": "g",
-      "replacement": {
-        "type": "characterImage"
-      }
-    },
-    {
-      "groupId": 3,
-      "title": "Character Image + Name",
-      "games": ["ALL"],
-      "offset": 3,
-      "regex": "cn_(.*?)_cn",
-      "flags": "g",
-      "replacement": {
-        "type": "characterImageName"
-      }
-    },
-    {
-      "groupId": 3,
-      "title": "Character Image as Tooltip",
-      "games": ["ALL"],
-      "offset": 3,
-      "regex": "ca_(.*?)_ca",
-      "flags": "g",
-      "replacement": {
-        "type": "characterTooltip"
       }
     }
   ]
