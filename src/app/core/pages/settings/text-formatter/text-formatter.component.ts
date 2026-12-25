@@ -22,8 +22,6 @@ export class TextFormatterComponent implements OnInit {
   formattedText: SafeHtml = '';
   showFormatted: boolean = false;
 
-  allFormatsList: any[] = [];
-  // formatsList: any[] = [];
   groupedFormatsList: any[] = [];
 
   constructor(
@@ -35,13 +33,12 @@ export class TextFormatterComponent implements OnInit {
 
   ngOnInit(): void {
     this.games = this.gamesService.getAllActive();
-    this.allFormatsList = this.textUtils.TEXT_FORMATS_LIST(this.gameCode);
     this.modifyFormatsList();
   }
 
   modifyFormatsList(): void {
-    const formatsList = this.allFormatsList
-      .filter(f => f.games.includes(this.gameCode) || f.games == 'ALL')
+    const allFormatsList: any[] = this.textUtils.TEXT_FORMATS_LIST(this.gameCode);
+    const formatsList = allFormatsList
       .map(f => {
         let rawText = f.regex.toString()
           .replace(' ', '')
@@ -60,7 +57,6 @@ export class TextFormatterComponent implements OnInit {
   }
 
   onGameChange(): void {
-    this.allFormatsList = this.textUtils.TEXT_FORMATS_LIST(this.gameCode);
     this.modifyFormatsList();
     this.formatText();
   }
